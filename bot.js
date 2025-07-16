@@ -19,7 +19,7 @@ const CREATOR_INFO = {
 let sudoUsers = new Set();
 
 // Bot owner configuration - Replace with your actual phone number
-const BOT_OWNER = '2348124269148@s.whatsapp.net'; // e.g., '2348124269148@s.whatsapp.net'
+const BOT_OWNER = '2349160935693@s.whatsapp.net'; // e.g., '2349160935693@s.whatsapp.net'
 
 // Load sudo users from database
 function loadSudoUsers() {
@@ -34,7 +34,7 @@ function loadSudoUsers() {
     }
     
     // Always add bot owner as sudo user
-    if (BOT_OWNER !== '2348124269148@s.whatsapp.net') {
+    if (BOT_OWNER !== '2349160935693@s.whatsapp.net') {
         sudoUsers.add(BOT_OWNER);
         console.log(`✅ Bot owner ${BOT_OWNER} automatically added as sudo user`);
     }
@@ -64,7 +64,7 @@ function isBotOwner(userId) {
 // Check if user can use the bot (bot owner or sudo user)
 function canUseBot(userId) {
     // TEMPORARY: If bot owner is not set, allow everyone to use the bot
-    if (BOT_OWNER === '2348124269148@s.whatsapp.net') {
+    if (BOT_OWNER === '2349160935693@s.whatsapp.net') {
         console.log('⚠️ Bot owner not set - allowing all users temporarily');
         return true;
     }
@@ -395,7 +395,7 @@ const COMMAND_DOCS = {
     '!add': {
         description: "Add a user to the group (Admin only)",
         usage: "!add <phone_number>",
-        example: "!add 2348124269148",
+        example: "!add 2349160935693",
         category: "Group"
     },
     '!promote': {
